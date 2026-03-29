@@ -1,12 +1,12 @@
- Documentação dos Endpoints da API
+# Documentação dos Endpoints da API
 
- GET /
+## GET /
 
 Verifica se a API está funcionando.
 
 Resposta:
 
-json
+```json
 {
   "mensagem": "API de Tarefas funcionando com Flask!"
 }
@@ -18,7 +18,7 @@ Lista todas as tarefas cadastradas.
 
 Exemplo de resposta:
 
-json
+```json
 [
   {
     "descricao": "Finalizar atividade",
@@ -35,7 +35,7 @@ json
 ]
 ```
 
-GET /tarefas/{id}
+## GET /tarefas/{id}
 
 Busca uma tarefa específica pelo ID.
 
@@ -55,7 +55,7 @@ Resposta:
 }
 ```
 
-POST /tarefas
+## POST /tarefas
 
 Cadastra uma nova tarefa.
 
@@ -83,7 +83,7 @@ Resposta:
 }
 ```
 
- PUT /tarefas/{id}
+## PUT /tarefas/{id}
 
 Atualiza uma tarefa existente.
 
@@ -117,7 +117,7 @@ Resposta:
 }
 ```
 
-DELETE /tarefas/{id}
+## DELETE /tarefas/{id}
 
 Remove uma tarefa do sistema.
 
@@ -134,3 +134,4 @@ Resposta:
   "mensagem": "Tarefa excluída com sucesso!"
 }
 ```
+
