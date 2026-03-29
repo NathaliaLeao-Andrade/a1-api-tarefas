@@ -35,7 +35,7 @@ def inicio():
     return jsonify({"mensagem": "API de Tarefas funcionando com Flask!"})
 
 
-# CREATE - cadastrar nova tarefa
+# CREATE
 @app.route("/tarefas", methods=["POST"])
 def cadastrar_tarefa():
     tarefas = ler_tarefas()
@@ -69,14 +69,14 @@ def cadastrar_tarefa():
     }), 201
 
 
-# READ - listar todas as tarefas
+# READ 
 @app.route("/tarefas", methods=["GET"])
 def listar_tarefas():
     tarefas = ler_tarefas()
     return jsonify(tarefas), 200
 
 
-# READ - buscar tarefa por id
+# READ
 @app.route("/tarefas/<int:id>", methods=["GET"])
 def buscar_tarefa(id):
     tarefas = ler_tarefas()
@@ -88,7 +88,7 @@ def buscar_tarefa(id):
     return jsonify({"erro": "Tarefa não encontrada."}), 404
 
 
-# UPDATE - atualizar tarefa
+# UPDATE 
 @app.route("/tarefas/<int:id>", methods=["PUT"])
 def atualizar_tarefa(id):
     tarefas = ler_tarefas()
@@ -113,7 +113,7 @@ def atualizar_tarefa(id):
     return jsonify({"erro": "Tarefa não encontrada."}), 404
 
 
-# DELETE - excluir tarefa
+# DELETE 
 @app.route("/tarefas/<int:id>", methods=["DELETE"])
 def excluir_tarefa(id):
     tarefas = ler_tarefas()
